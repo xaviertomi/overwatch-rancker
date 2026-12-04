@@ -10,7 +10,7 @@
       "Temps_Jeu_Total_Heures": 776.32
     },
     "leCongolais": {
-      "Temps_Jeu_Total_Heures": 775.61
+      "Temps_Jeu_Total_Heures": 775.91
     },
     "Aupif": {
       "Temps_Jeu_Total_Heures": 579.91
@@ -288,7 +288,7 @@
       },
       {
         "pseudo": "Colbern",
-        "score": 59.68,
+        "score": 59.63,
         "Temps_Jeu_Heures": 11.91,
         "Winrate_%": 52.5,
         "KDA": 3.11,
@@ -299,7 +299,7 @@
       },
       {
         "pseudo": "Jhonasse",
-        "score": 25.27,
+        "score": 25.08,
         "Temps_Jeu_Heures": 17.92,
         "Winrate_%": 48.0,
         "KDA": 3.09,
@@ -310,14 +310,14 @@
       },
       {
         "pseudo": "leCongolais",
-        "score": 21.03,
-        "Temps_Jeu_Heures": 23.63,
-        "Winrate_%": 37.34,
+        "score": 20.58,
+        "Temps_Jeu_Heures": 23.93,
+        "Winrate_%": 37.5,
         "KDA": 2.81,
-        "Elims_Moyenne": 18.53,
-        "Assists_Moyenne": 3.7,
-        "Degats_Moyenne": 9909.38,
-        "Soins_Moyenne": 20.2
+        "Elims_Moyenne": 18.46,
+        "Assists_Moyenne": 3.72,
+        "Degats_Moyenne": 9949.93,
+        "Soins_Moyenne": 19.95
       }
     ],
     "ramattra": [
