@@ -7,7 +7,7 @@
       "Temps_Jeu_Total_Heures": 1003.62
     },
     "leCongolais": {
-      "Temps_Jeu_Total_Heures": 780.55
+      "Temps_Jeu_Total_Heures": 780.72
     },
     "Zenitude": {
       "Temps_Jeu_Total_Heures": 779.87
@@ -22,10 +22,10 @@
       "Temps_Jeu_Total_Heures": 546.03
     },
     "Tomix": {
-      "Temps_Jeu_Total_Heures": 513.49
+      "Temps_Jeu_Total_Heures": 513.72
     },
     "Colbern": {
-      "Temps_Jeu_Total_Heures": 477.48
+      "Temps_Jeu_Total_Heures": 477.65
     }
   },
   "Tank": {
@@ -195,13 +195,13 @@
       {
         "pseudo": "Tomix",
         "score": 100.0,
-        "Temps_Jeu_Heures": 7.22,
-        "Winrate_%": 46.0,
+        "Temps_Jeu_Heures": 7.36,
+        "Winrate_%": 47.06,
         "KDA": 3.32,
-        "Elims_Moyenne": 18.09,
+        "Elims_Moyenne": 18.07,
         "Assists_Moyenne": 3.58,
-        "Degats_Moyenne": 9928.09,
-        "Soins_Moyenne": 523.11
+        "Degats_Moyenne": 9885.87,
+        "Soins_Moyenne": 548.6
       },
       {
         "pseudo": "Jhonasse",
@@ -240,7 +240,7 @@
       },
       {
         "pseudo": "Jhonasse",
-        "score": 18.67,
+        "score": 18.68,
         "Temps_Jeu_Heures": 17.65,
         "Winrate_%": 50.0,
         "KDA": 3.69,
@@ -257,8 +257,8 @@
         "KDA": 3.75,
         "Elims_Moyenne": 17.98,
         "Assists_Moyenne": 7.16,
-        "Degats_Moyenne": 8918.81,
-        "Soins_Moyenne": 2387.89
+        "Degats_Moyenne": 8918.3,
+        "Soins_Moyenne": 2387.75
       }
     ],
     "mauga": [
@@ -402,13 +402,13 @@
       },
       {
         "pseudo": "Tomix",
-        "score": 37.5,
-        "Temps_Jeu_Heures": 25.1,
-        "Winrate_%": 52.78,
-        "KDA": 2.51,
-        "Elims_Moyenne": 16.79,
-        "Assists_Moyenne": 1.78,
-        "Degats_Moyenne": 9351.65,
+        "score": 39.34,
+        "Temps_Jeu_Heures": 25.2,
+        "Winrate_%": 53.04,
+        "KDA": 2.52,
+        "Elims_Moyenne": 16.83,
+        "Assists_Moyenne": 1.79,
+        "Degats_Moyenne": 9363.51,
         "Soins_Moyenne": 0.0
       },
       {
@@ -599,7 +599,7 @@
       },
       {
         "pseudo": "Tomix",
-        "score": 57.55,
+        "score": 57.62,
         "Temps_Jeu_Heures": 17.4,
         "Winrate_%": 42.15,
         "KDA": 4.18,
@@ -610,7 +610,7 @@
       },
       {
         "pseudo": "Thieuthieu",
-        "score": 45.14,
+        "score": 45.33,
         "Temps_Jeu_Heures": 12.12,
         "Winrate_%": 47.06,
         "KDA": 3.28,
@@ -621,13 +621,13 @@
       },
       {
         "pseudo": "leCongolais",
-        "score": 42.24,
-        "Temps_Jeu_Heures": 42.56,
-        "Winrate_%": 50.17,
+        "score": 42.48,
+        "Temps_Jeu_Heures": 42.73,
+        "Winrate_%": 50.0,
         "KDA": 3.68,
         "Elims_Moyenne": 19.01,
         "Assists_Moyenne": 4.37,
-        "Degats_Moyenne": 10062.27,
+        "Degats_Moyenne": 10067.97,
         "Soins_Moyenne": 0.0
       }
     ]
@@ -1193,12 +1193,12 @@
       {
         "pseudo": "Colbern",
         "score": 48.15,
-        "Temps_Jeu_Heures": 11.56,
-        "Winrate_%": 63.29,
+        "Temps_Jeu_Heures": 11.74,
+        "Winrate_%": 62.5,
         "KDA": 2.43,
-        "Elims_Moyenne": 18.79,
+        "Elims_Moyenne": 18.71,
         "Assists_Moyenne": 0.97,
-        "Degats_Moyenne": 10493.07,
+        "Degats_Moyenne": 10481.77,
         "Soins_Moyenne": 0.0
       }
     ],
