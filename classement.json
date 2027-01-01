@@ -4,7 +4,7 @@
       "Temps_Jeu_Total_Heures": 1442.69
     },
     "Jhonasse": {
-      "Temps_Jeu_Total_Heures": 1010.53
+      "Temps_Jeu_Total_Heures": 1011.79
     },
     "leCongolais": {
       "Temps_Jeu_Total_Heures": 786.31
@@ -16,16 +16,16 @@
       "Temps_Jeu_Total_Heures": 579.12
     },
     "Aupif": {
-      "Temps_Jeu_Total_Heures": 565.85
+      "Temps_Jeu_Total_Heures": 566.31
     },
     "badslayeur": {
-      "Temps_Jeu_Total_Heures": 551.04
+      "Temps_Jeu_Total_Heures": 552.63
     },
     "Tomix": {
       "Temps_Jeu_Total_Heures": 516.41
     },
     "Colbern": {
-      "Temps_Jeu_Total_Heures": 480.68
+      "Temps_Jeu_Total_Heures": 481.71
     }
   },
   "Tank": {
@@ -104,7 +104,7 @@
     "dva": [
       {
         "pseudo": "Nao",
-        "score": 91.06,
+        "score": 91.11,
         "Temps_Jeu_Heures": 36.22,
         "Winrate_%": 58.85,
         "KDA": 7.59,
@@ -115,7 +115,7 @@
       },
       {
         "pseudo": "Thieuthieu",
-        "score": 72.4,
+        "score": 72.48,
         "Temps_Jeu_Heures": 25.89,
         "Winrate_%": 61.29,
         "KDA": 5.78,
@@ -126,7 +126,7 @@
       },
       {
         "pseudo": "Zenitude",
-        "score": 71.32,
+        "score": 71.42,
         "Temps_Jeu_Heures": 21.79,
         "Winrate_%": 54.55,
         "KDA": 5.87,
@@ -137,29 +137,29 @@
       },
       {
         "pseudo": "Jhonasse",
-        "score": 38.07,
-        "Temps_Jeu_Heures": 39.19,
-        "Winrate_%": 49.64,
-        "KDA": 4.58,
-        "Elims_Moyenne": 19.48,
-        "Assists_Moyenne": 5.95,
-        "Degats_Moyenne": 9526.95,
-        "Soins_Moyenne": 447.11
+        "score": 37.8,
+        "Temps_Jeu_Heures": 39.46,
+        "Winrate_%": 49.45,
+        "KDA": 4.56,
+        "Elims_Moyenne": 19.46,
+        "Assists_Moyenne": 5.97,
+        "Degats_Moyenne": 9516.2,
+        "Soins_Moyenne": 451.7
       },
       {
         "pseudo": "Aupif",
-        "score": 32.2,
-        "Temps_Jeu_Heures": 10.29,
+        "score": 32.26,
+        "Temps_Jeu_Heures": 10.31,
         "Winrate_%": 53.42,
-        "KDA": 5.25,
-        "Elims_Moyenne": 19.58,
-        "Assists_Moyenne": 7.31,
-        "Degats_Moyenne": 7308.29,
-        "Soins_Moyenne": 419.19
+        "KDA": 5.26,
+        "Elims_Moyenne": 19.56,
+        "Assists_Moyenne": 7.29,
+        "Degats_Moyenne": 7306.19,
+        "Soins_Moyenne": 421.53
       },
       {
         "pseudo": "badslayeur",
-        "score": 30.54,
+        "score": 30.68,
         "Temps_Jeu_Heures": 28.69,
         "Winrate_%": 49.75,
         "KDA": 4.89,
@@ -170,7 +170,7 @@
       },
       {
         "pseudo": "Tomix",
-        "score": 15.17,
+        "score": 15.28,
         "Temps_Jeu_Heures": 13.59,
         "Winrate_%": 38.38,
         "KDA": 4.75,
@@ -181,7 +181,7 @@
       },
       {
         "pseudo": "leCongolais",
-        "score": 12.09,
+        "score": 12.18,
         "Temps_Jeu_Heures": 48.25,
         "Winrate_%": 51.32,
         "KDA": 3.89,
@@ -335,13 +335,13 @@
       {
         "pseudo": "Jhonasse",
         "score": 66.67,
-        "Temps_Jeu_Heures": 40.19,
-        "Winrate_%": 57.09,
-        "KDA": 3.64,
+        "Temps_Jeu_Heures": 40.42,
+        "Winrate_%": 57.39,
+        "KDA": 3.65,
         "Elims_Moyenne": 19.54,
         "Assists_Moyenne": 2.6,
-        "Degats_Moyenne": 11126.58,
-        "Soins_Moyenne": 338.87
+        "Degats_Moyenne": 11138.91,
+        "Soins_Moyenne": 336.96
       },
       {
         "pseudo": "leCongolais",
@@ -369,13 +369,13 @@
       },
       {
         "pseudo": "Jhonasse",
-        "score": 55.05,
-        "Temps_Jeu_Heures": 160.45,
-        "Winrate_%": 56.55,
+        "score": 54.85,
+        "Temps_Jeu_Heures": 160.94,
+        "Winrate_%": 56.43,
         "KDA": 2.63,
         "Elims_Moyenne": 17.11,
         "Assists_Moyenne": 1.72,
-        "Degats_Moyenne": 9562.76,
+        "Degats_Moyenne": 9562.48,
         "Soins_Moyenne": 0.0
       },
       {
@@ -461,7 +461,7 @@
     "sigma": [
       {
         "pseudo": "Thieuthieu",
-        "score": 66.17,
+        "score": 66.29,
         "Temps_Jeu_Heures": 23.49,
         "Winrate_%": 53.57,
         "KDA": 3.46,
@@ -472,7 +472,7 @@
       },
       {
         "pseudo": "Tomix",
-        "score": 56.26,
+        "score": 56.48,
         "Temps_Jeu_Heures": 13.63,
         "Winrate_%": 45.54,
         "KDA": 3.93,
@@ -483,7 +483,7 @@
       },
       {
         "pseudo": "Jhonasse",
-        "score": 55.74,
+        "score": 55.79,
         "Temps_Jeu_Heures": 13.44,
         "Winrate_%": 55.91,
         "KDA": 3.73,
@@ -505,18 +505,18 @@
       },
       {
         "pseudo": "Aupif",
-        "score": 47.66,
-        "Temps_Jeu_Heures": 17.96,
-        "Winrate_%": 49.62,
-        "KDA": 3.5,
-        "Elims_Moyenne": 18.33,
-        "Assists_Moyenne": 2.45,
-        "Degats_Moyenne": 11088.87,
+        "score": 47.68,
+        "Temps_Jeu_Heures": 18.04,
+        "Winrate_%": 50.0,
+        "KDA": 3.49,
+        "Elims_Moyenne": 18.31,
+        "Assists_Moyenne": 2.44,
+        "Degats_Moyenne": 11090.17,
         "Soins_Moyenne": 0.0
       },
       {
         "pseudo": "leCongolais",
-        "score": 43.03,
+        "score": 43.15,
         "Temps_Jeu_Heures": 34.28,
         "Winrate_%": 52.85,
         "KDA": 3.18,
@@ -530,13 +530,13 @@
       {
         "pseudo": "Jhonasse",
         "score": 60.0,
-        "Temps_Jeu_Heures": 14.56,
+        "Temps_Jeu_Heures": 14.58,
         "Winrate_%": 49.02,
-        "KDA": 3.55,
-        "Elims_Moyenne": 19.57,
-        "Assists_Moyenne": 3.94,
-        "Degats_Moyenne": 9373.32,
-        "Soins_Moyenne": 1076.95
+        "KDA": 3.54,
+        "Elims_Moyenne": 19.55,
+        "Assists_Moyenne": 3.93,
+        "Degats_Moyenne": 9370.08,
+        "Soins_Moyenne": 1077.78
       },
       {
         "pseudo": "leCongolais",
@@ -564,14 +564,14 @@
       },
       {
         "pseudo": "Aupif",
-        "score": 83.98,
-        "Temps_Jeu_Heures": 103.56,
+        "score": 84.05,
+        "Temps_Jeu_Heures": 103.65,
         "Winrate_%": 57.93,
         "KDA": 5.6,
-        "Elims_Moyenne": 19.7,
-        "Assists_Moyenne": 5.29,
-        "Degats_Moyenne": 8799.56,
-        "Soins_Moyenne": 100.08
+        "Elims_Moyenne": 19.71,
+        "Assists_Moyenne": 5.3,
+        "Degats_Moyenne": 8799.65,
+        "Soins_Moyenne": 101.34
       },
       {
         "pseudo": "Tomix",
@@ -786,17 +786,17 @@
       {
         "pseudo": "Colbern",
         "score": 88.43,
-        "Temps_Jeu_Heures": 64.92,
-        "Winrate_%": 53.41,
+        "Temps_Jeu_Heures": 65.18,
+        "Winrate_%": 53.39,
         "KDA": 2.09,
-        "Elims_Moyenne": 16.06,
+        "Elims_Moyenne": 16.04,
         "Assists_Moyenne": 1.29,
-        "Degats_Moyenne": 8499.92,
-        "Soins_Moyenne": 40.01
+        "Degats_Moyenne": 8502.75,
+        "Soins_Moyenne": 40.38
       },
       {
         "pseudo": "Nao",
-        "score": 29.74,
+        "score": 29.97,
         "Temps_Jeu_Heures": 16.11,
         "Winrate_%": 44.44,
         "KDA": 2.22,
@@ -807,7 +807,7 @@
       },
       {
         "pseudo": "Jhonasse",
-        "score": 22.33,
+        "score": 22.32,
         "Temps_Jeu_Heures": 30.27,
         "Winrate_%": 45.59,
         "KDA": 1.94,
@@ -914,7 +914,7 @@
       },
       {
         "pseudo": "Nao",
-        "score": 72.31,
+        "score": 69.53,
         "Temps_Jeu_Heures": 12.02,
         "Winrate_%": 50.62,
         "KDA": 2.39,
@@ -925,14 +925,14 @@
       },
       {
         "pseudo": "badslayeur",
-        "score": 2.32,
-        "Temps_Jeu_Heures": 14.23,
-        "Winrate_%": 50.0,
-        "KDA": 1.21,
-        "Elims_Moyenne": 11.73,
+        "score": 2.34,
+        "Temps_Jeu_Heures": 14.41,
+        "Winrate_%": 50.49,
+        "KDA": 1.22,
+        "Elims_Moyenne": 11.72,
         "Assists_Moyenne": 0.07,
-        "Degats_Moyenne": 5518.01,
-        "Soins_Moyenne": 115.14
+        "Degats_Moyenne": 5511.75,
+        "Soins_Moyenne": 115.66
       }
     ],
     "hanzo": [
@@ -973,7 +973,7 @@
     "junkrat": [
       {
         "pseudo": "Tomix",
-        "score": 92.93,
+        "score": 92.78,
         "Temps_Jeu_Heures": 20.65,
         "Winrate_%": 53.06,
         "KDA": 2.59,
@@ -984,18 +984,18 @@
       },
       {
         "pseudo": "badslayeur",
-        "score": 76.77,
-        "Temps_Jeu_Heures": 23.66,
-        "Winrate_%": 54.88,
+        "score": 76.91,
+        "Temps_Jeu_Heures": 23.79,
+        "Winrate_%": 55.15,
         "KDA": 2.33,
-        "Elims_Moyenne": 16.92,
-        "Assists_Moyenne": 2.27,
-        "Degats_Moyenne": 7447.19,
+        "Elims_Moyenne": 16.91,
+        "Assists_Moyenne": 2.28,
+        "Degats_Moyenne": 7450.08,
         "Soins_Moyenne": 0.0
       },
       {
         "pseudo": "Zenitude",
-        "score": 58.84,
+        "score": 58.69,
         "Temps_Jeu_Heures": 13.27,
         "Winrate_%": 48.91,
         "KDA": 2.28,
@@ -1193,12 +1193,12 @@
       {
         "pseudo": "Colbern",
         "score": 48.15,
-        "Temps_Jeu_Heures": 12.73,
-        "Winrate_%": 62.07,
-        "KDA": 2.43,
-        "Elims_Moyenne": 18.67,
-        "Assists_Moyenne": 1.01,
-        "Degats_Moyenne": 10583.32,
+        "Temps_Jeu_Heures": 12.92,
+        "Winrate_%": 61.8,
+        "KDA": 2.42,
+        "Elims_Moyenne": 18.5,
+        "Assists_Moyenne": 1.02,
+        "Degats_Moyenne": 10571.73,
         "Soins_Moyenne": 0.0
       }
     ],
@@ -1529,7 +1529,7 @@
     "widowmaker": [
       {
         "pseudo": "Nao",
-        "score": 77.72,
+        "score": 77.73,
         "Temps_Jeu_Heures": 266.51,
         "Winrate_%": 46.65,
         "KDA": 3.09,
@@ -1540,7 +1540,7 @@
       },
       {
         "pseudo": "Zenitude",
-        "score": 72.9,
+        "score": 73.01,
         "Temps_Jeu_Heures": 75.17,
         "Winrate_%": 49.27,
         "KDA": 2.64,
@@ -1551,7 +1551,7 @@
       },
       {
         "pseudo": "Aupif",
-        "score": 43.77,
+        "score": 44.09,
         "Temps_Jeu_Heures": 14.22,
         "Winrate_%": 47.52,
         "KDA": 1.88,
@@ -1562,7 +1562,7 @@
       },
       {
         "pseudo": "Jhonasse",
-        "score": 30.39,
+        "score": 30.73,
         "Temps_Jeu_Heures": 11.09,
         "Winrate_%": 47.62,
         "KDA": 1.8,
@@ -1574,12 +1574,12 @@
       {
         "pseudo": "badslayeur",
         "score": 22.22,
-        "Temps_Jeu_Heures": 15.79,
+        "Temps_Jeu_Heures": 15.83,
         "Winrate_%": 58.06,
         "KDA": 1.64,
-        "Elims_Moyenne": 10.94,
-        "Assists_Moyenne": 2.47,
-        "Degats_Moyenne": 4334.29,
+        "Elims_Moyenne": 10.91,
+        "Assists_Moyenne": 2.46,
+        "Degats_Moyenne": 4330.5,
         "Soins_Moyenne": 0.0
       }
     ]
@@ -1643,14 +1643,14 @@
       },
       {
         "pseudo": "Jhonasse",
-        "score": 43.11,
-        "Temps_Jeu_Heures": 46.75,
-        "Winrate_%": 46.65,
-        "KDA": 3.26,
-        "Elims_Moyenne": 9.07,
-        "Assists_Moyenne": 11.19,
-        "Degats_Moyenne": 3007.27,
-        "Soins_Moyenne": 6922.27
+        "score": 42.68,
+        "Temps_Jeu_Heures": 46.85,
+        "Winrate_%": 46.5,
+        "KDA": 3.25,
+        "Elims_Moyenne": 9.05,
+        "Assists_Moyenne": 11.17,
+        "Degats_Moyenne": 3007.06,
+        "Soins_Moyenne": 6919.97
       },
       {
         "pseudo": "badslayeur",
@@ -1746,18 +1746,18 @@
       },
       {
         "pseudo": "Jhonasse",
-        "score": 57.97,
-        "Temps_Jeu_Heures": 22.59,
-        "Winrate_%": 62.03,
-        "KDA": 3.82,
-        "Elims_Moyenne": 12.98,
-        "Assists_Moyenne": 17.17,
-        "Degats_Moyenne": 4364.74,
-        "Soins_Moyenne": 7389.47
+        "score": 56.78,
+        "Temps_Jeu_Heures": 22.76,
+        "Winrate_%": 62.26,
+        "KDA": 3.81,
+        "Elims_Moyenne": 12.93,
+        "Assists_Moyenne": 17.1,
+        "Degats_Moyenne": 4359.3,
+        "Soins_Moyenne": 7391.54
       },
       {
         "pseudo": "Thieuthieu",
-        "score": 52.19,
+        "score": 51.95,
         "Temps_Jeu_Heures": 17.72,
         "Winrate_%": 58.82,
         "KDA": 3.67,
@@ -1768,7 +1768,7 @@
       },
       {
         "pseudo": "Aupif",
-        "score": 41.56,
+        "score": 41.36,
         "Temps_Jeu_Heures": 11.04,
         "Winrate_%": 57.89,
         "KDA": 3.57,
@@ -1779,7 +1779,7 @@
       },
       {
         "pseudo": "leCongolais",
-        "score": 38.14,
+        "score": 37.92,
         "Temps_Jeu_Heures": 11.42,
         "Winrate_%": 58.75,
         "KDA": 3.2,
@@ -1932,7 +1932,7 @@
     "kiriko": [
       {
         "pseudo": "Aupif",
-        "score": 65.76,
+        "score": 65.75,
         "Temps_Jeu_Heures": 50.48,
         "Winrate_%": 51.18,
         "KDA": 4.16,
@@ -1943,7 +1943,7 @@
       },
       {
         "pseudo": "Thieuthieu",
-        "score": 65.63,
+        "score": 65.62,
         "Temps_Jeu_Heures": 176.15,
         "Winrate_%": 53.28,
         "KDA": 3.94,
@@ -1954,18 +1954,18 @@
       },
       {
         "pseudo": "Colbern",
-        "score": 63.83,
-        "Temps_Jeu_Heures": 70.52,
-        "Winrate_%": 52.17,
+        "score": 63.76,
+        "Temps_Jeu_Heures": 71.04,
+        "Winrate_%": 52.16,
         "KDA": 3.72,
-        "Elims_Moyenne": 8.32,
+        "Elims_Moyenne": 8.31,
         "Assists_Moyenne": 14.55,
-        "Degats_Moyenne": 3064.7,
-        "Soins_Moyenne": 9237.1
+        "Degats_Moyenne": 3064.79,
+        "Soins_Moyenne": 9237.61
       },
       {
         "pseudo": "Tomix",
-        "score": 50.54,
+        "score": 50.53,
         "Temps_Jeu_Heures": 40.96,
         "Winrate_%": 49.65,
         "KDA": 4.74,
@@ -2022,7 +2022,7 @@
     "lifeweaver": [
       {
         "pseudo": "Nao",
-        "score": 67.79,
+        "score": 67.74,
         "Temps_Jeu_Heures": 72.67,
         "Winrate_%": 52.57,
         "KDA": 5.56,
@@ -2033,18 +2033,18 @@
       },
       {
         "pseudo": "badslayeur",
-        "score": 62.0,
-        "Temps_Jeu_Heures": 30.26,
+        "score": 62.02,
+        "Temps_Jeu_Heures": 30.39,
         "Winrate_%": 56.73,
-        "KDA": 4.15,
+        "KDA": 4.14,
         "Elims_Moyenne": 6.33,
-        "Assists_Moyenne": 14.66,
-        "Degats_Moyenne": 1710.12,
-        "Soins_Moyenne": 9849.41
+        "Assists_Moyenne": 14.67,
+        "Degats_Moyenne": 1707.69,
+        "Soins_Moyenne": 9853.17
       },
       {
         "pseudo": "Tomix",
-        "score": 35.49,
+        "score": 35.46,
         "Temps_Jeu_Heures": 17.46,
         "Winrate_%": 53.85,
         "KDA": 4.1,
@@ -2125,14 +2125,14 @@
       },
       {
         "pseudo": "badslayeur",
-        "score": 71.75,
-        "Temps_Jeu_Heures": 66.59,
+        "score": 71.6,
+        "Temps_Jeu_Heures": 66.63,
         "Winrate_%": 58.17,
         "KDA": 3.19,
         "Elims_Moyenne": 1.64,
-        "Assists_Moyenne": 18.5,
-        "Degats_Moyenne": 335.49,
-        "Soins_Moyenne": 9715.34
+        "Assists_Moyenne": 18.49,
+        "Degats_Moyenne": 335.29,
+        "Soins_Moyenne": 9712.35
       },
       {
         "pseudo": "Thieuthieu",
@@ -2195,7 +2195,7 @@
     "moira": [
       {
         "pseudo": "Nao",
-        "score": 93.92,
+        "score": 93.93,
         "Temps_Jeu_Heures": 22.69,
         "Winrate_%": 56.69,
         "KDA": 6.57,
@@ -2206,18 +2206,18 @@
       },
       {
         "pseudo": "Colbern",
-        "score": 54.61,
-        "Temps_Jeu_Heures": 63.19,
+        "score": 54.7,
+        "Temps_Jeu_Heures": 63.25,
         "Winrate_%": 57.95,
         "KDA": 4.3,
-        "Elims_Moyenne": 19.02,
+        "Elims_Moyenne": 19.01,
         "Assists_Moyenne": 11.03,
-        "Degats_Moyenne": 7194.38,
-        "Soins_Moyenne": 7675.28
+        "Degats_Moyenne": 7191.51,
+        "Soins_Moyenne": 7678.14
       },
       {
         "pseudo": "Zenitude",
-        "score": 48.87,
+        "score": 49.0,
         "Temps_Jeu_Heures": 11.86,
         "Winrate_%": 41.25,
         "KDA": 4.36,
@@ -2228,18 +2228,18 @@
       },
       {
         "pseudo": "badslayeur",
-        "score": 48.63,
-        "Temps_Jeu_Heures": 22.25,
+        "score": 48.51,
+        "Temps_Jeu_Heures": 22.29,
         "Winrate_%": 45.07,
-        "KDA": 3.94,
-        "Elims_Moyenne": 17.25,
-        "Assists_Moyenne": 12.35,
-        "Degats_Moyenne": 5163.1,
-        "Soins_Moyenne": 8372.58
+        "KDA": 3.93,
+        "Elims_Moyenne": 17.22,
+        "Assists_Moyenne": 12.32,
+        "Degats_Moyenne": 5160.96,
+        "Soins_Moyenne": 8377.09
       },
       {
         "pseudo": "leCongolais",
-        "score": 20.69,
+        "score": 20.77,
         "Temps_Jeu_Heures": 14.52,
         "Winrate_%": 49.52,
         "KDA": 3.85,
